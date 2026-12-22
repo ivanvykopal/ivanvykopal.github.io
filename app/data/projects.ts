@@ -62,7 +62,7 @@ export const projectGroups: ProjectGroup[] = [
       {
         name: 'Summer and winter schools in AI and NLP',
         description: 'A maintained list and website of AI and NLP summer and winter schools.',
-        url: 'https://github.com/ivanvykopal/winter-summer-schools',
+        url: 'https://github.com/nlp-conf-tools/winter-summer-schools',
         host: 'GitHub',
       },
       {
