@@ -17,8 +17,8 @@
     "date-fns": "^2.30.0",
     "dotenv": "^16.3.1",
     "googleapis": "^126.0.1",
-    "kysely": "^0.26.3",
-    "kysely-planetscale": "^1.4.0",
+    "kysely": "^0.28.17",
+    "kysely-planetscale": "^1.7.1",
     "next": "^15.0.0",
     "next-auth": "^4.24.11",
     "next-contentlayer2": "^0.5.8",
@@ -41,8 +41,25 @@
     "@types/react": "18.2.21",
     "@types/react-dom": "18.2.7",
     "autoprefixer": "^10.4.15",
-    "postcss": "^8.4.29",
+    "postcss": "^8.5.35",
     "tailwindcss": "^3.3.3",
     "typescript": "5.2.2"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "$postcss"
+    },
+    "uuid": "^11.1.1",
+    "toml": "^5.0.1",
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.6"
+    },
+    "@contentlayer2/source-files": {
+      "zod": "^4.6.7"
+    },
+    "@opentelemetry/core": "^2.8.0",
+    "@opentelemetry/sdk-trace-base": "^2.8.0",
+    "@opentelemetry/sdk-trace-node": "^2.8.0",
+    "@opentelemetry/exporter-trace-otlp-grpc": "^0.219.0"
   }
 }
